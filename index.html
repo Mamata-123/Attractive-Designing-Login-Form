@@ -1,0 +1,42 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Animated Login Page</title> 
+        <link rel="stylesheet" href="style.css"> 
+        <form class="login" onsubmit="handleLogin(event)"> 
+        <style> .login-form { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 15px; } 
+        </style> 
+    </head> 
+    <body> 
+        <div class="square"> 
+            <i style="--clr:#27c1c1;"></i> 
+            <i style="--clr:#c098a5;"></i> 
+            <i style="--clr:#969416;"></i> 
+            <div class="Login"> 
+                <h2>Login</h2> 
+                <div class="inputBx"> 
+                    <input type="text" placeholder="Username" required> 
+                </div> 
+                <div class="inputBx"> 
+                    <input type="password" placeholder="Password" required> 
+                </div> 
+                <div class="inputBx"> 
+                    <input type="submit" value="Sign in"> 
+                </div> 
+                <div class="links"> 
+                        <a href="#">Forget Password</a> 
+                        <a href="#">Signup</a> 
+                </div> 
+            </div> 
+        </div> 
+                
+                
+        <script src="index.js"></script> 
+    </body> 
+</html>
